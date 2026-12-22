@@ -1,0 +1,96 @@
+{"id": "T001", "subject": "Locked out", "body": "I typed my password wrong too many times and now my account is locked. I can't log in to anything.", "category": "access", "priority": "P2", "team": "Identity & Access"}
+{"id": "T002", "subject": "Password expired", "body": "Windows says my password has expired but the change screen gives an error. Can someone reset it?", "category": "access", "priority": "P2", "team": "Identity & Access"}
+{"id": "T003", "subject": "MFA new phone", "body": "Got a new phone over the weekend and the authenticator app is gone. Can't approve sign-ins.", "category": "access", "priority": "P2", "team": "Identity & Access"}
+{"id": "T004", "subject": "Can't open finance folder", "body": "Since this morning the shared drive Finance folder says access denied. I had access yesterday.", "category": "access", "priority": "P3", "team": "Identity & Access"}
+{"id": "T005", "subject": "Login loop", "body": "The intranet keeps sending me back to the sign-in page after I enter my code. Other sites work.", "category": "access", "priority": "P3", "team": "Identity & Access"}
+{"id": "T006", "subject": "account for new starter", "body": "Maria starts on Monday in Sales. Please create her account and email.", "category": "request", "priority": "P4", "team": "Identity & Access"}
+{"id": "T007", "subject": "Remove access", "body": "Jukka left the company on Friday. Please disable his accounts today.", "category": "access", "priority": "P2", "team": "Identity & Access"}
+{"id": "T008", "subject": "SSO error in CRM", "body": "CRM shows 'SAML response invalid' when I log in through SSO. Colleagues get the same.", "category": "access", "priority": "P2", "team": "Identity & Access"}
+{"id": "T009", "subject": "forgot pw", "body": "forgot my password again sorry", "category": "access", "priority": "P3", "team": "Identity & Access"}
+{"id": "T010", "subject": "Need admin rights", "body": "I need local admin rights to install a printer driver.", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T011", "subject": "Wrong permissions", "body": "I can see the HR salary folder, I don't think I should. Please check.", "category": "security", "priority": "P2", "team": "Security Operations"}
+{"id": "T012", "subject": "Smart card not read", "body": "The badge reader at my desk doesn't read my smart card so I can't log in to the PC.", "category": "hardware", "priority": "P2", "team": "Workplace"}
+{"id": "T013", "subject": "Laptop won't start", "body": "My laptop shows a black screen and the power light blinks orange. I have a client call at 2.", "category": "hardware", "priority": "P2", "team": "Workplace"}
+{"id": "T014", "subject": "Broken screen", "body": "Dropped my laptop, the screen is cracked but it still works with an external monitor.", "category": "hardware", "priority": "P3", "team": "Workplace"}
+{"id": "T015", "subject": "Printer jam 3rd floor", "body": "The big printer on the 3rd floor keeps jamming. Several of us use it.", "category": "hardware", "priority": "P3", "team": "Workplace"}
+{"id": "T016", "subject": "Monitor flickering", "body": "Second monitor flickers every few seconds. Tried another cable.", "category": "hardware", "priority": "P4", "team": "Workplace"}
+{"id": "T017", "subject": "Keyboard keys", "body": "Some keys on my keyboard stopped working (E and R).", "category": "hardware", "priority": "P4", "team": "Workplace"}
+{"id": "T018", "subject": "Battery swollen", "body": "My laptop battery is bulging and the touchpad is lifting. Is this safe to use?", "category": "hardware", "priority": "P2", "team": "Workplace"}
+{"id": "T019", "subject": "Docking station", "body": "Dock doesn't charge the laptop anymore, monitors still work.", "category": "hardware", "priority": "P3", "team": "Workplace"}
+{"id": "T020", "subject": "headset", "body": "Need a new headset, the mic on mine is broken. I'm in calls all day.", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T021", "subject": "Phone not charging", "body": "Work phone doesn't charge, tried two chargers.", "category": "hardware", "priority": "P3", "team": "Workplace"}
+{"id": "T022", "subject": "Webcam not detected", "body": "Teams says no camera found. Webcam worked last week.", "category": "hardware", "priority": "P3", "team": "Workplace"}
+{"id": "T023", "subject": "PC very slow", "body": "My PC takes 15 minutes to start and freezes when I open Excel. Disk is at 100% in task manager.", "category": "hardware", "priority": "P3", "team": "Workplace"}
+{"id": "T024", "subject": "Spilled coffee", "body": "Spilled coffee on my laptop keyboard, it turned off. Please help, I have a deadline today.", "category": "hardware", "priority": "P2", "team": "Workplace"}
+{"id": "T025", "subject": "VPN won't connect", "body": "VPN client says 'authentication failed' from home. Password is correct, I can log into webmail.", "category": "network", "priority": "P2", "team": "Network"}
+{"id": "T026", "subject": "Wifi drops", "body": "Office wifi drops every 10 minutes in the meeting rooms on floor 2.", "category": "network", "priority": "P3", "team": "Network"}
+{"id": "T027", "subject": "Slow internet", "body": "Internet is very slow today, downloads take forever. Is something going on?", "category": "network", "priority": "P3", "team": "Network"}
+{"id": "T028", "subject": "Can't reach file server", "body": "From the Tampere office I can't open \\\\fs01. Helsinki colleagues can.", "category": "network", "priority": "P2", "team": "Network"}
+{"id": "T029", "subject": "Guest wifi password", "body": "What is the guest wifi password for our visitors today?", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T030", "subject": "VPN slow", "body": "VPN connects but everything is very slow, video calls break up.", "category": "network", "priority": "P3", "team": "Network"}
+{"id": "T031", "subject": "Ethernet port dead", "body": "The network socket at desk 4B doesn't work, laptop says cable unplugged.", "category": "network", "priority": "P4", "team": "Network"}
+{"id": "T032", "subject": "DNS issue?", "body": "Some internal sites don't load by name but work by IP address.", "category": "network", "priority": "P2", "team": "Network"}
+{"id": "T033", "subject": "No network in warehouse", "body": "Handheld scanners in the warehouse lost connection. Picking has stopped for the whole shift.", "category": "outage", "priority": "P1", "team": "Network"}
+{"id": "T034", "subject": "Teams calls choppy", "body": "Teams calls are choppy only on office wifi, fine on my phone hotspot.", "category": "network", "priority": "P3", "team": "Network"}
+{"id": "T035", "subject": "Firewall block", "body": "A supplier portal is blocked by the firewall, I need it for invoices.", "category": "request", "priority": "P3", "team": "Network"}
+{"id": "T036", "subject": "Home router", "body": "My home internet is down, can IT help? I'm working remotely today.", "category": "network", "priority": "P4", "team": "Service Desk"}
+{"id": "T037", "subject": "Excel crashes", "body": "Excel crashes every time I open the budget file. Other files are fine.", "category": "software", "priority": "P3", "team": "Applications"}
+{"id": "T038", "subject": "Outlook search", "body": "Outlook search finds nothing older than last month.", "category": "email", "priority": "P3", "team": "Service Desk"}
+{"id": "T039", "subject": "ERP error on save", "body": "When saving an order in the ERP I get 'Error 5021: posting period closed'. This blocks invoicing for our team.", "category": "software", "priority": "P2", "team": "Applications"}
+{"id": "T040", "subject": "Install Python", "body": "Please install Python 3.12 and VS Code on my laptop.", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T041", "subject": "Teams won't update", "body": "Teams says an update failed and keeps restarting.", "category": "software", "priority": "P3", "team": "Applications"}
+{"id": "T042", "subject": "Report wrong numbers", "body": "The sales dashboard shows last week's numbers twice. Management meeting is tomorrow.", "category": "software", "priority": "P2", "team": "Applications"}
+{"id": "T043", "subject": "PDF won't print", "body": "PDFs print as blank pages from Acrobat, Word prints fine.", "category": "software", "priority": "P4", "team": "Applications"}
+{"id": "T044", "subject": "License expired", "body": "Adobe says my license has expired.", "category": "software", "priority": "P3", "team": "Applications"}
+{"id": "T045", "subject": "Bug in expense app", "body": "The expense app rejects receipts over 10 MB without a message.", "category": "software", "priority": "P4", "team": "Applications"}
+{"id": "T046", "subject": "Browser extension", "body": "Can I install a password manager extension in Chrome?", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T047", "subject": "Timesheet app 500", "body": "Timesheet app gives 'HTTP 500' for me since lunch. Payroll closes today at 16.", "category": "software", "priority": "P2", "team": "Applications"}
+{"id": "T048", "subject": "Word templates missing", "body": "Company Word templates disappeared from the template list.", "category": "software", "priority": "P4", "team": "Applications"}
+{"id": "T049", "subject": "Mailbox full", "body": "I can't send emails, it says my mailbox is full.", "category": "email", "priority": "P2", "team": "Service Desk"}
+{"id": "T050", "subject": "Shared mailbox", "body": "Please give me access to the support@ shared mailbox.", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T051", "subject": "Emails not arriving", "body": "Customers say their emails to me bounce back with 'recipient not found'.", "category": "email", "priority": "P2", "team": "Service Desk"}
+{"id": "T052", "subject": "Calendar sync", "body": "My calendar on the phone doesn't show new meetings.", "category": "email", "priority": "P4", "team": "Service Desk"}
+{"id": "T053", "subject": "Out of office", "body": "How do I set an out of office reply? I'm off from tomorrow.", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T054", "subject": "Signature", "body": "Please update my email signature with my new title.", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T055", "subject": "Sent email to wrong person", "body": "I sent a customer's contract to the wrong external address by mistake. Can it be recalled?", "category": "security", "priority": "P2", "team": "Security Operations"}
+{"id": "T056", "subject": "Distribution list", "body": "Add the new interns to the all-staff list please.", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T057", "subject": "Outlook keeps asking password", "body": "Outlook asks for my password every few minutes.", "category": "email", "priority": "P3", "team": "Service Desk"}
+{"id": "T058", "subject": "Spam increase", "body": "I'm getting lots of spam in the last two days, can you filter it?", "category": "email", "priority": "P4", "team": "Service Desk"}
+{"id": "T059", "subject": "Attachment blocked", "body": "A customer's .zip attachment was blocked, I need the files.", "category": "email", "priority": "P3", "team": "Service Desk"}
+{"id": "T060", "subject": "Delayed emails", "body": "Emails from outside arrive 30-60 minutes late for everyone in our team.", "category": "email", "priority": "P2", "team": "Service Desk"}
+{"id": "T061", "subject": "Suspicious email", "body": "Got an email from 'IT support' asking me to confirm my password at a strange link. I clicked it but didn't type anything.", "category": "security", "priority": "P2", "team": "Security Operations"}
+{"id": "T062", "subject": "I entered my password on a fake page", "body": "I think I typed my password into a fake Microsoft page an hour ago.", "category": "security", "priority": "P1", "team": "Security Operations"}
+{"id": "T063", "subject": "Lost laptop", "body": "Left my work laptop on the train this morning.", "category": "security", "priority": "P1", "team": "Security Operations"}
+{"id": "T064", "subject": "Strange login alerts", "body": "I keep getting MFA prompts I didn't start, at night.", "category": "security", "priority": "P1", "team": "Security Operations"}
+{"id": "T065", "subject": "USB found", "body": "Found a USB stick in the car park with our logo. Should I plug it in to see whose it is?", "category": "security", "priority": "P3", "team": "Security Operations"}
+{"id": "T066", "subject": "Ransom note", "body": "Files on the shared drive have a .locked extension and there is a README asking for bitcoin.", "category": "security", "priority": "P1", "team": "Security Operations"}
+{"id": "T067", "subject": "Antivirus alert", "body": "Antivirus popped up 'threat quarantined' after I opened an attachment.", "category": "security", "priority": "P2", "team": "Security Operations"}
+{"id": "T068", "subject": "Phishing report", "body": "Forwarding a phishing email for you to check, I didn't click anything.", "category": "security", "priority": "P4", "team": "Security Operations"}
+{"id": "T069", "subject": "CEO asked for gift cards", "body": "Our CEO emailed me asking to buy gift cards urgently and send the codes. Looks odd.", "category": "security", "priority": "P2", "team": "Security Operations"}
+{"id": "T070", "subject": "Shared password", "body": "My colleague wrote the admin password on a sticky note on the screen.", "category": "security", "priority": "P3", "team": "Security Operations"}
+{"id": "T071", "subject": "Unknown device", "body": "There's an unknown device logged into my account from another country.", "category": "security", "priority": "P1", "team": "Security Operations"}
+{"id": "T072", "subject": "Stolen phone", "body": "My work phone was stolen last night.", "category": "security", "priority": "P1", "team": "Security Operations"}
+{"id": "T073", "subject": "New laptop for intern", "body": "We need a laptop for a summer intern starting 2 June.", "category": "request", "priority": "P4", "team": "Workplace"}
+{"id": "T074", "subject": "Software request", "body": "Please install Power BI Desktop for me.", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T075", "subject": "Move desk", "body": "I'm moving to desk 5C next week, please move my phone and dock.", "category": "request", "priority": "P4", "team": "Workplace"}
+{"id": "T076", "subject": "Second monitor", "body": "Could I get a second monitor?", "category": "request", "priority": "P4", "team": "Workplace"}
+{"id": "T077", "subject": "Teams room booking", "body": "Can you set up a Teams meeting room for the board meeting?", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T078", "subject": "Access to SharePoint site", "body": "Please add me to the Marketing SharePoint site.", "category": "request", "priority": "P4", "team": "Identity & Access"}
+{"id": "T079", "subject": "Question about backups", "body": "Are files on my desktop backed up?", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T080", "subject": "Phone number transfer", "body": "Please transfer my old mobile number to the work subscription.", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T081", "subject": "API key for supplier", "body": "Our supplier needs an API key for the order integration test environment.", "category": "request", "priority": "P3", "team": "Applications"}
+{"id": "T082", "subject": "Training", "body": "Is there training for the new ERP version?", "category": "request", "priority": "P4", "team": "Service Desk"}
+{"id": "T083", "subject": "Leaving equipment", "body": "Where do I return my laptop on my last day?", "category": "request", "priority": "P4", "team": "Workplace"}
+{"id": "T084", "subject": "Mouse", "body": "Need a new mouse.", "category": "request", "priority": "P4", "team": "Workplace"}
+{"id": "T085", "subject": "Email down for everyone", "body": "Nobody in the office can send or receive email since 9:05.", "category": "outage", "priority": "P1", "team": "Service Desk"}
+{"id": "T086", "subject": "ERP down", "body": "ERP shows 'service unavailable' for everyone. Invoicing and orders are stopped.", "category": "outage", "priority": "P1", "team": "Applications"}
+{"id": "T087", "subject": "Website down", "body": "Our public website returns a 502 error. Customers are calling.", "category": "outage", "priority": "P1", "team": "Applications"}
+{"id": "T088", "subject": "Internet down Oulu", "body": "Whole Oulu office has no internet.", "category": "outage", "priority": "P1", "team": "Network"}
+{"id": "T089", "subject": "VPN down for all", "body": "No one can connect to VPN, about 40 remote people are affected.", "category": "outage", "priority": "P1", "team": "Network"}
+{"id": "T090", "subject": "Teams outage?", "body": "Teams is not loading for several people in our team, others are fine.", "category": "outage", "priority": "P2", "team": "Applications"}
+{"id": "T091", "subject": "Payroll system down", "body": "Payroll system won't open for the HR team. Salaries are paid tomorrow.", "category": "outage", "priority": "P1", "team": "Applications"}
+{"id": "T092", "subject": "Printers offline", "body": "All printers in the building show offline.", "category": "outage", "priority": "P2", "team": "Workplace"}
+{"id": "T093", "subject": "Phone system down", "body": "Customer service phone line gives a busy tone for all callers.", "category": "outage", "priority": "P1", "team": "Network"}
+{"id": "T094", "subject": "Shared drive slow for all", "body": "The shared drive is extremely slow for the whole office, opening files takes minutes.", "category": "outage", "priority": "P2", "team": "Network"}
+{"id": "T095", "subject": "Login down", "body": "Nobody can sign in to anything, SSO page shows an error.", "category": "outage", "priority": "P1", "team": "Identity & Access"}
+{"id": "T096", "subject": "Intranet down", "body": "Intranet is down but nothing urgent depends on it today.", "category": "outage", "priority": "P3", "team": "Applications"}
