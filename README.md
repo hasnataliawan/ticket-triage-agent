@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.webp" alt="Ticket Triage Agent: what it does, its tech and a screenshot" width="100%"></p>
+
 # Ticket Triage Agent
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude_API-D97757?logo=anthropic&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
