@@ -1,8 +1,12 @@
+<p align="center"><img src="docs/banner.webp" alt="Ticket Triage Agent: what it does, its tech and a screenshot" width="100%"></p>
+
 # Ticket Triage Agent
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude_API-D97757?logo=anthropic&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 An AI agent for an IT service desk. For every incoming ticket it decides the **category**, the **priority (P1-P4)** and the **team** that should handle it, writes a one-line summary and a first reply for the user, and flags anything risky for a person to review. It is measured against 96 labelled tickets and compared with a keyword-rules baseline.
 
-> **Result:** _Claude: X% of tickets fully right (category, priority and team) vs 32% for keyword rules; real P1s missed: Y of 15 vs 4 of 15._ Run `python -m triage.evaluate` to fill in X and Y.
+> **Measured so far:** the keyword-rules baseline gets 32% of tickets fully right (category, priority and team) and misses 4 of 15 real P1s. Claude's score is not recorded yet: `python -m triage.evaluate` runs the comparison with your own API key.
 
 ![Queue screenshot](docs/queue-baseline.png)
 _The queue with the keyword baseline. Note the VPN ticket sent to Identity & Access and the phishing ticket at P3: the kind of mistakes the AI should fix._
@@ -39,6 +43,14 @@ flowchart LR
 
 The full report with the most common mistakes is written to `results/report.md`.
 
+## Built with
+
+- **Python**: language
+- **Claude API (structured outputs)**: AI
+- **Pydantic**: schemas
+- **FastAPI, Uvicorn**: dashboard
+- **pytest**: tests
+
 ## Run it
 
 ```bash
@@ -62,3 +74,11 @@ API: `POST /api/triage` with `{"subject": "...", "body": "..."}` returns the tri
 - Learn from corrections: when an agent re-routes a ticket, store it as an example for the prompt.
 - Connect to a real helpdesk (Jira Service Management, ServiceNow or Freshdesk) through its API.
 - Detect duplicates, so twenty "email is down" tickets become one incident.
+
+## Contributing
+
+This is a portfolio project, but issues and suggestions are welcome. To propose a change, open an issue first, then a pull request from a branch with a short description and passing tests.
+
+## License
+
+[MIT](LICENSE).
