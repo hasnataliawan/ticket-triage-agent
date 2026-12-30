@@ -8,6 +8,8 @@ from __future__ import annotations
 import html
 import itertools
 import os
+import re
+from pathlib import Path
 
 from fastapi import FastAPI, Form, HTTPException
 from fastapi.responses import HTMLResponse, RedirectResponse
@@ -62,31 +64,26 @@ def submit(subject: str = Form(""), body: str = Form("")):
     return RedirectResponse("/", status_code=303)
 
 
-COLORS = {"P1": "#dc2626", "P2": "#ea580c", "P3": "#ca8a04", "P4": "#64748b"}
+PAGE = (Path(__file__).parent / "static" / "page.html").read_text(encoding="utf-8")
+
+
+def _row(t: Ticket, r: Triage) -> str:
+    e = html.escape
+    summary = f"<div><h3>In short</h3><p>{e(r.summary)}</p></div>" if r.summary != t.subject else ""
+    review = "<span class='eye'>Needs a person to check</span>" if r.needs_human_review else ""
+    return (f"<details class='t'><summary><h2>{e(t.subject)}</h2><div><b>{e(r.team.value)}</b>{e(r.category.value.capitalize())} {review}</div></summary>"
+            f"<div class='more'>{summary}<div><h3>Why</h3><p>{e(r.reason)}</p></div>"
+            f"<div><h3>Draft reply</h3><p>{e(r.draft_reply)}</p></div></div></details>")
 
 
 @app.get("/", response_class=HTMLResponse)
 def index():
-    e = html.escape
-    rows = "".join(
-        f"<tr><td><b style='color:{COLORS[r.priority.value]}'>{r.priority.value}</b></td>"
-        f"<td>{e(t.subject)}<br><small>{e(r.summary)}</small></td><td>{r.category.value}</td>"
-        f"<td>{e(r.team.value)}</td><td>{'⚑ review' if r.needs_human_review else ''}</td>"
-        f"<td><small>{e(r.reason)}</small><details><summary>Draft reply</summary><p>{e(r.draft_reply)}</p></details></td></tr>"
-        for t, r in sorted(QUEUE, key=lambda x: x[1].priority.value)
-    )
-    return f"""<!doctype html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width">
-<title>Ticket Triage Agent</title><style>
-body{{font-family:system-ui,sans-serif;max-width:1000px;margin:24px auto;padding:0 16px;color:#0f172a}}
-input,textarea{{width:100%;padding:8px;margin:4px 0;border:1px solid #cbd5e1;border-radius:8px;font:inherit}}
-button{{background:#2563eb;color:#fff;border:0;border-radius:8px;padding:8px 16px;font:inherit}}
-table{{width:100%;border-collapse:collapse;margin-top:16px}}td,th{{border-bottom:1px solid #e2e8f0;padding:8px;text-align:left;vertical-align:top}}
-small{{color:#64748b}}</style></head><body>
-<h1>Ticket Triage Agent</h1><p><small>Engine: {e(ENGINE or _triager()[1])}. Draft replies are never sent automatically.</small></p>
-<form method=post action=/submit><input name=subject placeholder=Subject>
-<textarea name=body rows=3 placeholder="Describe the problem"></textarea><button>Triage</button></form>
-<table><tr><th>Priority</th><th>Ticket</th><th>Category</th><th>Team</th><th></th><th>Why</th></tr>{rows or '<tr><td colspan=6><small>No tickets yet.</small></td></tr>'}</table>
-</body></html>"""
+    bands = "".join(
+        f"<section class='band {p}'><p>{p}</p>" + "".join(_row(t, r) for t, r in QUEUE if r.priority.value == p) + "</section>"
+        for p in ("P1", "P2", "P3", "P4") if any(r.priority.value == p for _, r in QUEUE))
+    values = {"engine": html.escape(ENGINE or _triager()[1]),
+              "bands": bands or "<section class='band P3'><p class='none'>No tickets yet.</p></section>"}
+    return re.sub(r"\[\[(\w+)\]\]", lambda k: values[k[1]], PAGE)
 
 
 @app.on_event("startup")

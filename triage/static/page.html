@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ticket Triage Agent</title><meta name="theme-color" content="#ff8a2b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff8a2b'/%3E%3Cpath d='M6 10h20M6 17h13M6 23h7' stroke='%232b1206' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap">
+<style>
+:root{--ink:#2b1206;--soft:#6d4a37;--hot:#ff8a2b;--out:cubic-bezier(.23,1,.32,1);--pad:clamp(18px,4.5vw,72px)}
+@view-transition{navigation:auto}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 "Bricolage Grotesque",sans-serif}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px 60px;padding:34px var(--pad) 40px;align-items:end}
+h1{font-size:1.6rem;font-weight:700;letter-spacing:-.02em;line-height:1.1;margin:0 0 10px}header p{margin:0;color:var(--soft);max-width:42ch}
+form{display:grid;grid-template-columns:1fr auto;gap:10px}label{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+input,textarea{font:inherit;color:inherit;border:0;border-bottom:2px solid var(--ink);padding:10px 0;background:none;width:100%;border-radius:0}input{font-size:1.45rem;font-weight:600;grid-column:1/-1}textarea{resize:vertical;min-height:52px;height:52px;field-sizing:content}
+::placeholder{color:var(--soft);opacity:1}button{font:700 1.1rem "Bricolage Grotesque",sans-serif;background:var(--ink);color:#fff;border:0;border-radius:99px;padding:0 32px;min-height:52px;align-self:end;cursor:pointer;transition:transform 140ms var(--out),background-color 160ms}button:active{transform:scale(.97)}
+.band{padding:var(--gap) var(--pad);background:var(--bg)}
+.band>p{margin:0 0 6px;font-weight:600}.P1{--bg:var(--hot);--gap:40px;--s:clamp(3.4rem,11.5vw,11rem);--w:800;--lh:.84}.P2{--bg:#ffc089;--gap:32px;--s:clamp(2.2rem,5.4vw,4.8rem);--w:700;--lh:.95}.P3{--bg:#ffe5cd;--gap:30px;--s:clamp(1.45rem,2.5vw,2.1rem);--w:600;--lh:1.1}.P4{--bg:#fff;--gap:28px;--s:1.15rem;--w:500;--lh:1.3}
+.t{border-top:2px solid var(--ink)}.t:first-of-type{border:0}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) minmax(170px,230px);gap:8px 40px;align-items:end;padding:calc(10px + var(--s)*.09) 0}summary::-webkit-details-marker{display:none}
+summary h2{margin:0;font-size:var(--s);font-weight:var(--w);line-height:var(--lh);letter-spacing:-.03em;font-stretch:88%;overflow-wrap:anywhere;text-wrap:balance;transform-origin:0 100%;transition:transform 260ms var(--out)}.P3 summary h2,.P4 summary h2{letter-spacing:-.02em}
+summary div{line-height:1.35}summary div b{display:block}summary .eye{display:block;width:fit-content;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.more{display:grid;grid-template-columns:1fr 1.5fr;gap:12px 60px;padding:8px 0 30px;max-width:1100px}.more h3{font-size:1rem;margin:0 0 4px}.more p{margin:0;white-space:pre-line}
+.none{font-size:clamp(2.4rem,6vw,5rem);font-weight:700;letter-spacing:-.04em;line-height:1;margin:0}
+@supports(interpolate-size:allow-keywords){:root{interpolate-size:allow-keywords}.t::details-content{height:0;overflow:clip;transition:height 280ms var(--out),content-visibility 280ms allow-discrete}.t[open]::details-content{height:auto}}
+.P1 h2{animation:up 700ms var(--out) backwards}@keyframes up{from{font-stretch:75%;transform:scale(.72)}}
+@media(hover:hover) and (pointer:fine){button:hover{background:#55290f}.P2 summary:hover h2,.P3 summary:hover h2,.P4 summary:hover h2{transform:translateX(12px)}}
+@media(max-width:760px){header,.more{grid-template-columns:1fr}header{padding-top:24px}summary{grid-template-columns:1fr;gap:6px}form{grid-template-columns:1fr}button{width:100%}}
+@media(prefers-reduced-motion:reduce){*,::details-content{animation:none!important;transition:none!important}@view-transition{navigation:none}}
+</style></head><body>
+<header><div><h1>Ticket Triage Agent</h1><p>The bigger a ticket is, the sooner it needs someone. Sorted by [[engine]]. Draft replies are never sent automatically.</p></div>
+<form method="post" action="/submit"><label for="s">Subject</label><input id="s" name="subject" placeholder="What is the problem?" autocomplete="off"><label for="b">Details</label><textarea id="b" name="body" placeholder="Describe it in a sentence or two"></textarea><button>Triage</button></form></header>
+<main>[[bands]]</main></body></html>
